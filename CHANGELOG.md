@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
+[Semantic Versioning](https://semver.org/) (0.x releases may change the API between minor versions).
+
+## [0.1.0] - 2026-12-02
+
+First release, a Rust counterpart of the PHP package `simplesoftwareio/simple-qrcode`.
+
+### Added
+
+- `QrCode` fluent builder: size, margin, error correction, foreground and background color (with alpha),
+  encoding (UTF-8, ISO-8859-1, ASCII), module style (square or dot) and a forced version.
+- SVG output (document, inline element and `data:` URI) and PNG output (bytes and `data:` URI, `png` feature).
+- Logo merge into PNG output, with automatic error correction `H` and a size limit.
+- `payload` helpers: email, phone, SMS, geo, Bitcoin, Wi-Fi and vCard.
+- Typed `Error` for oversized data, bad options, too-small PNG sizes and bad logos.
+- `laravel` feature (default): `QrCodeConfig` section with `QRCODE_*` variables, `QrCodeServiceProvider`,
+  `QrCodeFactory` singleton and `svg_response` / `png_response` helpers.
+- `minijinja` feature (default): `qrcode(..)` and `qrcode_uri(..)` view functions.
