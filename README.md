@@ -1,6 +1,6 @@
 # laravel-qrcode
 
-> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. See [all OzSuite packages](#ozsuite-packages).
+> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. A community package, not an official Laravel package. See [all OzSuite packages](https://github.com/ozkanozcan/laravel-rust-packages).
 
 QR code generation for [Laravel Rust](https://laravel.com/rust): a fluent builder that renders SVG and PNG, data-type
 helpers, a config section, view functions and response helpers. It is the Rust counterpart of the PHP package
@@ -147,23 +147,7 @@ integration tests boot a testing `Application` with the provider.
 
 ## OzSuite packages
 
-OzSuite is a family of open-source packages for Laravel Rust, maintained by Özkan Özcan.
-
-| Crate | What it does |
-|---|---|
-| [laravel-telegram](https://crates.io/crates/laravel-telegram) | Telegram Bot notification channel |
-| [laravel-whatsapp](https://crates.io/crates/laravel-whatsapp) | WhatsApp Business Cloud API notification channel |
-| [laravel-twilio](https://crates.io/crates/laravel-twilio) | Twilio SMS, MMS, WhatsApp and voice notifications |
-| [laravel-netgsm](https://crates.io/crates/laravel-netgsm) | NetGSM SMS notifications (Turkey) |
-| [laravel-iletimerkezi](https://crates.io/crates/laravel-iletimerkezi) | İleti Merkezi SMS notifications (Turkey) |
-| **laravel-qrcode** | QR codes as SVG or PNG |
-| [laravel-barcode](https://crates.io/crates/laravel-barcode) | 1D barcodes: Code 128, EAN, UPC and more |
-| [laravel-sqids](https://crates.io/crates/laravel-sqids) | Short, unique ids with Sqids |
-| [laravel-hashids](https://crates.io/crates/laravel-hashids) | Hashids, compatible with PHP vinkla/hashids |
-| [laravel-captcha](https://crates.io/crates/laravel-captcha) | reCAPTCHA, Cloudflare Turnstile and hCaptcha |
-| [laravel-geoip](https://crates.io/crates/laravel-geoip) | IP geolocation with MaxMind, ipinfo and ip-api |
-| [laravel-breadcrumbs](https://crates.io/crates/laravel-breadcrumbs) | Breadcrumbs with HTML and JSON-LD output |
-| [laravel-slug](https://crates.io/crates/laravel-slug) | URL slugs for models, Turkish-aware |
+OzSuite is a family of open-source packages for Laravel Rust, maintained by Özkan Özcan. The full, up-to-date list lives at [ozkanozcan/laravel-rust-packages](https://github.com/ozkanozcan/laravel-rust-packages).
 
 ## License
 
