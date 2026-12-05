@@ -1,6 +1,6 @@
 [package]
 name = "laravel-qrcode"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -23,7 +23,7 @@ laravel = ["dep:laravel-rust"]
 minijinja = ["laravel", "laravel-rust/minijinja"]
 
 [dependencies]
-laravel-rust = { version = "0.1", default-features = false, optional = true }
+laravel-rust = { version = ">=0.1, <0.3", default-features = false, optional = true }
 png = { version = "0.18", optional = true }
 qrcode = { version = "0.15", default-features = false, features = ["std"] }
 thiserror = "2"
